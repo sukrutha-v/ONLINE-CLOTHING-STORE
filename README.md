@@ -9,7 +9,7 @@ Supervisor: Mr. B. Avinash, Assistant Professor.
 - Sure Lakshmi Lahari
 - Shaik Shaheen
 - Sivaratri Venkata Siva Bhramari
-- Vadlamudi Sukrutha
+- Vadlamudi Sukrutha(Team Leader)
 
 ## About
 A web-based store where customers browse and order clothing and an administrator manages stock and orders.
